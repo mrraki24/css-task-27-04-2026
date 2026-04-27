@@ -1,0 +1,175 @@
+.container {
+    width: 90%;
+    margin: auto;
+    background-color: aliceblue;
+}
+
+.header {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.card {
+    background: #fff;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-group {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+button {
+    border: none;
+    padding: 8px 10px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.red {
+    background-color: #e74c3c;
+}
+
+.green {
+    background-color: #2ecc71;
+}
+
+.blue {
+    background-color: #3498db;
+}
+
+.gray {
+    background-color: #95a5a6;
+}
+
+
+.gradient-box {
+    height: 80px;
+    border-radius: 10px;
+    background: linear-gradient(to right, #ff9966, #ff5e62);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.border-box {
+    padding: 10px;
+    margin: 8px 0;
+}
+
+
+.shadow-card {
+    padding: 15px;
+    box-shadow: 0 2px 5px gray;
+    transition: 0.3s;
+}
+
+.shadow-card:hover {
+    box-shadow: 0 8px 20px black;
+}
+
+
+.button1 {
+    background-color: #2ecc71;
+    color: black;
+}
+
+.button1:hover {
+    background: #ff5e62;
+    color: white;
+    ;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+
+.overflow-text {
+    height: 40px;
+    overflow: scroll;
+    border: 1px solid black;
+    padding: 5px;
+}
+
+ul li {
+    list-style-type: square;
+}
+
+.btn {
+    color: chocolate;
+    border: 2px dashed blue;
+}
+
+.btn2 {
+    color: chocolate;
+    border: 2px double blue;
+}
+
+.btn3 {
+    color: chocolate;
+    border: 2px dotted blue;
+}
+
+.btn4 {
+    color: chocolate;
+    border: 2px transparent;
+    background: transparent;
+}
+
+.btn5 {
+    color: chocolate;
+    border: 5px solid blue;
+}
+
+.btn6 {
+    color: chocolate;
+    width: 100px;
+    height: 100px;
+    border: 2px solid blue;
+    border-radius: 50%;
+    background-color: #3498db;
+}
+
+h2 {
+    color: black;
+    font-size: 30px;
+}
+
+.demo {
+    font-size: 40px;
+    color: rebeccapurple;
+}
+
+.text-demo {
+    overflow: hidden;
+    border: 2px solid black;
+    width: 200px;
+    height: 50px;
+
+}
+
+.demo1 {
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    font-weight: 10px;
+}
